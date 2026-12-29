@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "workspace-fs": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@example/mcp-fs"]
+    },
+    "calendar-ro": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@example/mcp-calendar"]
+    }
+  }
+}

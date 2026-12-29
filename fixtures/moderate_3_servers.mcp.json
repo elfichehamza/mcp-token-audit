@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "git-local": {
+      "command": "npx",
+      "args": ["-y", "@example/mcp-git"]
+    },
+    "docs-reader": {
+      "command": "npx",
+      "args": ["-y", "@example/mcp-docs"]
+    },
+    "sql-readonly": {
+      "command": "python3",
+      "args": ["server.py"]
+    }
+  }
+}

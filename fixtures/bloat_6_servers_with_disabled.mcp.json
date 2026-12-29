@@ -1,0 +1,35 @@
+{
+  "mcpServers": {
+    "git-local": {
+      "command": "npx",
+      "args": ["-y", "@example/mcp-git"],
+      "env": {
+        "FAKE_API_TOKEN": "SYNTHETIC_SECRET_MUST_NEVER_LEAK"
+      }
+    },
+    "docs-search": {
+      "command": "npx",
+      "args": ["-y", "@example/mcp-docs"],
+      "headers": {
+        "Authorization": "Bearer SYNTHETIC_SECRET_MUST_NEVER_LEAK"
+      }
+    },
+    "issue-tracker": {
+      "command": "npx",
+      "args": ["-y", "@example/mcp-issues"]
+    },
+    "object-storage": {
+      "command": "npx",
+      "args": ["-y", "@example/mcp-storage"]
+    },
+    "web-browser": {
+      "command": "npx",
+      "args": ["-y", "@example/mcp-browser"]
+    },
+    "legacy-analytics": {
+      "disabled": true,
+      "command": "npx",
+      "args": ["-y", "@example/mcp-legacy"]
+    }
+  }
+}

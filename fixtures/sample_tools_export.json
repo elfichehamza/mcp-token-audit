@@ -1,0 +1,16 @@
+{
+  "tools": [
+    {"name": "tool_01_list", "description": "List synthetic records with pagination.", "inputSchema": {"type": "object", "properties": {"cursor": {"type": "string"}, "limit": {"type": "integer"}}}},
+    {"name": "tool_02_get", "description": "Retrieve one synthetic record by ID.", "inputSchema": {"type": "object", "properties": {"id": {"type": "string"}}, "required": ["id"]}},
+    {"name": "tool_03_search", "description": "Search synthetic records by keyword.", "inputSchema": {"type": "object", "properties": {"query": {"type": "string"}}, "required": ["query"]}},
+    {"name": "tool_04_filter", "description": "Filter synthetic records by status tag.", "inputSchema": {"type": "object", "properties": {"status": {"type": "string"}}}},
+    {"name": "tool_05_count", "description": "Count synthetic records matching criteria.", "inputSchema": {"type": "object", "properties": {"tag": {"type": "string"}}}},
+    {"name": "tool_06_diff", "description": "Compute a synthetic diff between two revisions.", "inputSchema": {"type": "object", "properties": {"from": {"type": "string"}, "to": {"type": "string"}}}},
+    {"name": "tool_07_validate", "description": "Validate a synthetic JSON payload against rules.", "inputSchema": {"type": "object", "properties": {"payload": {"type": "object"}}}},
+    {"name": "tool_08_export", "description": "Export synthetic report summary as JSON.", "inputSchema": {"type": "object", "properties": {"format": {"type": "string"}}}},
+    {"name": "tool_09_health", "description": "Check synthetic endpoint readiness status.", "inputSchema": {"type": "object", "properties": {}}},
+    {"name": "tool_10_schema", "description": "Inspect synthetic field schema definitions.", "inputSchema": {"type": "object", "properties": {"entity": {"type": "string"}}}},
+    {"name": "tool_11_tags", "description": "List available synthetic taxonomy tags.", "inputSchema": {"type": "object", "properties": {}}},
+    {"name": "tool_12_stats", "description": "Return synthetic aggregate summary counters.", "inputSchema": {"type": "object", "properties": {"window": {"type": "string"}}}}
+  ]
+}
